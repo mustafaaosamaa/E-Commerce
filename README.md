@@ -1,16 +1,34 @@
-# React + Vite
+# React E-Commerce App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple e-commerce web application built with React, Firebase Authentication, Material UI, JSON Server, and PayPal Sandbox integration.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Registration & Login
+- Google Authentication
+- Admin & User Roles
+- Protected Admin Routes
+- Add & Delete Products (Admin Only)
+- Fetch Products from API
+- PayPal Payment Integration
+- Responsive UI with Material UI (MUI)
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- React Router DOM
+- Firebase Authentication
+- Material UI (MUI)
+- JSON Server
+- Axios
+- PayPal React SDK
 
-## Expanding the ESLint configuration
+## Run Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Start React app:
+
+npm run dev
+
+### Start JSON Server:
+
+npx json-server --watch db.json --port 3000
